@@ -1,0 +1,9 @@
+{
+  "follow_up_code": "FOLLOW-UP",
+  "follow_up_days": 3,
+  "event_types": {
+    "Hospital stay": {"allowed_codes": ["BED-HOLD", "CASE-MGMT"], "needs_follow_up": true},
+    "Rehab stay": {"allowed_codes": ["CASE-MGMT"], "needs_follow_up": true},
+    "Family visit": {"allowed_codes": ["BED-HOLD"], "needs_follow_up": false}
+  }
+}
